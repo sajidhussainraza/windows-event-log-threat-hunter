@@ -1,0 +1,10 @@
+Windows Event Log Threat Hunter
+=================================
+
+Events analysed: 10
+Score: 100/100  Grade: A
+Clean. No significant attacker behaviour in this log.
+
+Events by ID: 4624: 3, 4625: 1, 4634: 1, 4688: 5
+
+No findings. Nothing in this log matched a known attacker technique.

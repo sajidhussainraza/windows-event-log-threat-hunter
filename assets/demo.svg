@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Terminal preview of Windows Event Log Threat Hunter grading the attack sample 0 out of 100, grade F, with 17 findings: 10 high, 6 medium, 1 low">
+<rect width="1000" height="560" fill="#0f172a"/>
+<rect x="24" y="24" width="952" height="512" rx="12" fill="#111827" stroke="#1e293b" stroke-width="2"/>
+<text x="52" y="70" font-family="monospace" font-size="20" fill="#94a3b8">$ python3 windows_event_log_threat_hunter.py examples/sample-attack-events.jsonl</text>
+<text x="52" y="112" font-family="monospace" font-size="22" font-weight="bold" fill="#f1f5f9">Windows Event Log Threat Hunter</text>
+<text x="52" y="146" font-family="monospace" font-size="20" fill="#f1f5f9">Events analysed: 21</text>
+<text x="52" y="180" font-family="monospace" font-size="20" fill="#f87171">Score: 0/100   Grade: F</text>
+<text x="52" y="214" font-family="monospace" font-size="20" fill="#f87171">Compromise indicators present. Treat as an incident now.</text>
+<text x="52" y="262" font-family="monospace" font-size="20" fill="#f87171">[HIGH] Password brute force: repeated failed logons</text>
+<text x="52" y="296" font-family="monospace" font-size="18" fill="#94a3b8">  Rule: BRUTE-FORCE  MITRE ATT&amp;CK: T1110.001  Events: 2-7</text>
+<text x="52" y="330" font-family="monospace" font-size="20" fill="#f87171">[HIGH] Successful logon after repeated failures</text>
+<text x="52" y="364" font-family="monospace" font-size="18" fill="#94a3b8">  Rule: SUCCESS-AFTER-BRUTE-FORCE  MITRE ATT&amp;CK: T1110.001</text>
+<text x="52" y="398" font-family="monospace" font-size="20" fill="#f87171">[HIGH] Credential-theft keywords in script or command</text>
+<text x="52" y="432" font-family="monospace" font-size="18" fill="#94a3b8">  Rule: CREDENTIAL-THEFT-KEYWORDS  MITRE ATT&amp;CK: T1003.001</text>
+<text x="52" y="466" font-family="monospace" font-size="20" fill="#f87171">[HIGH] Event log cleared</text>
+<text x="52" y="500" font-family="monospace" font-size="18" fill="#94a3b8">  Rule: LOG-CLEARED  MITRE ATT&amp;CK: T1070.001  Events: 21</text>
+</svg>

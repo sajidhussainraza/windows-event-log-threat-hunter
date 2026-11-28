@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Windows Event Log Threat Hunter logo: a shield over a log timeline">
+<rect width="512" height="512" rx="96" fill="#0b1e3a"/>
+<path d="M256 84 L384 132 V256 C384 348 328 420 256 448 C184 420 128 348 128 256 V132 Z" fill="#14b8a6" opacity="0.16"/>
+<path d="M256 84 L384 132 V256 C384 348 328 420 256 448 C184 420 128 348 128 256 V132 Z" fill="none" stroke="#14b8a6" stroke-width="10" stroke-linejoin="round"/>
+<rect x="176" y="210" width="160" height="14" rx="7" fill="#14b8a6"/>
+<rect x="176" y="244" width="110" height="14" rx="7" fill="#f59e0b"/>
+<rect x="176" y="278" width="140" height="14" rx="7" fill="#f1f5f9"/>
+<path d="M256 330 L288 362 L248 410" fill="none" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256" y="470" text-anchor="middle" font-family="Verdana, sans-serif" font-size="19" font-weight="bold" fill="#f1f5f9">EVENT LOG THREAT HUNTER</text>
+</svg>

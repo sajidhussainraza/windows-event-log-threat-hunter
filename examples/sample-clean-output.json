@@ -1,0 +1,18 @@
+{
+  "tool": "windows-event-log-threat-hunter",
+  "version": "1.0.0",
+  "events_analysed": 10,
+  "events_by_id": {
+    "4624": 3,
+    "4625": 1,
+    "4634": 1,
+    "4688": 5
+  },
+  "score": 100,
+  "grade": "A",
+  "findings": [],
+  "summary": {
+    "by_severity": {},
+    "by_category": {}
+  }
+}
